@@ -1,4 +1,9 @@
-"""Copy the supplied front page to /output/entry.png."""
+"""Copy the supplied front page to /output/entry.png.
+
+The grader owns /output (a root-owned mountpoint) and runs this
+program as uid 65534, so the program never alters the output
+directory itself: it only opens the one file inside it for writing.
+"""
 
 import os
 import sys
